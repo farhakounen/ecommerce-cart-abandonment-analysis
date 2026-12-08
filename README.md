@@ -94,6 +94,15 @@ Power BI| Dashboard development and visualization
 Jupyter Notebook| Python analysis environment
 pgAdmin 4| SQL query execution
 
+
+Dashboard Preview
+
+"Cart Abandonment Dashboard" (./dashboard-screenshot.jpeg)
+
+Dashboard Preview
+
+"Cart Abandonment Dashboard" (dashboard-screenshot.jpeg)
+
 6. Methodology
 
 A. Python – Data Inspection and Preprocessing
@@ -303,17 +312,15 @@ Step 4: Run SQL Analysis
 Step 5: Open the Power BI Dashboard
 
 Download or open the ".pbix" file using Power BI Desktop to explore the dashboard.
-
-14. Author and Contact
-
-Farha kounen
-
+## Author and Contact
+Farha Kounen
 Aspiring Data Analyst
 
-- GitHub: https://github.com/farhakounen
+- GitHub: "farhakounen" (https://github.com/farhakounen)
+- LinkedIn: linkedin:www.linkedin.com/in/farha-kounen-9a1711420
 
 ---
 
 Project Domain: E-commerce Analytics
 
-Core Skills: Python | PostgreSQL | SQL | Power BI | Data Inspection | Business Analysis
+Core Skills: Python | PostgreSQL | SQL | Power BI | Business Analysis

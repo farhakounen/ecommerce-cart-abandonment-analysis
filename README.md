@@ -1,8 +1,8 @@
-#E-Commerce Cart Abandonment Analysis
+# E-Commerce Cart Abandonment Analysis
 
 An end-to-end data analytics project analyzing customer purchasing behaviour, cart abandonment patterns, funnel conversion, and marketing performance in an e-commerce business.
 
-1. Project Overview
+## Project Overview
 
 Cart abandonment is a common challenge for e-commerce businesses. Customers may browse products, add items to their carts, and begin checkout without completing their purchases.
 
@@ -10,7 +10,7 @@ This project analyzes 120,000 e-commerce sessions to understand customer purchas
 
 The project uses Python for initial data inspection and preprocessing, PostgreSQL for SQL-based business analysis, and Power BI for interactive dashboard development.
 
-2. Problem Statement
+## Problem Statement
 
 E-commerce businesses invest in attracting visitors and encouraging them to purchase products. However, not every visitor completes the purchasing journey.
 
@@ -20,8 +20,7 @@ Main Business Question:
 
 How can an e-commerce business identify customer drop-offs, understand cart abandonment patterns, evaluate marketing performance, and use data-driven insights to improve purchase conversion?
 
-3. Project Objectives
-
+## Project Objective
 - Measure overall website funnel performance.
 - Identify the largest customer drop-off stage.
 - Analyze monthly cart abandonment trends.
@@ -32,7 +31,7 @@ How can an e-commerce business identify customer drop-offs, understand cart aban
 - Estimate potential value associated with abandoned carts.
 - Examine purchase and revenue patterns associated with discount usage.
 
-4. Datasets
+## Dataset Description
 
 This project uses two CSV datasets.
 
@@ -83,7 +82,7 @@ discount_applied| Discount indicator
 order_value| Recorded order/cart value
 revenue| Recorded revenue
 
-5. Tools and Technologies
+## Tools and Technologies
 
 Tool| Purpose
 Python| Initial data inspection and preprocessing
@@ -95,15 +94,7 @@ Jupyter Notebook| Python analysis environment
 pgAdmin 4| SQL query execution
 
 
-Dashboard Preview
-
-"Cart Abandonment Dashboard" (./dashboard-screenshot.jpeg)
-
-Dashboard Preview
-
-"Cart Abandonment Dashboard" (dashboard-screenshot.jpeg)
-
-6. Methodology
+## Methodology
 
 A. Python – Data Inspection and Preprocessing
 
@@ -164,7 +155,7 @@ The dashboard focuses on:
 - Marketing channel performance.
 - Funnel conversion analysis.
 
-7. Key Business Insights
+## Key Insights
 
 Overall Purchase Funnel
 
@@ -213,13 +204,8 @@ Potential Abandoned-Cart Value
 
 Important: Potential abandoned-cart value is not actual lost revenue or guaranteed recoverable revenue.
 
-8. Dashboard
 
-The Power BI dashboard provides a visual overview of e-commerce performance, customer behaviour, funnel conversion, and cart abandonment patterns.
-
-"E-Commerce Cart Abandonment Analysis Dashboard" (dashboard-screenshot.png)
-
-9. Results and Conclusion
+## Results and Conclusion
 
 The analysis identified significant drop-offs throughout the customer purchasing journey, particularly between product views and cart additions.
 
@@ -231,7 +217,7 @@ The findings highlight opportunities to improve product discovery, review the ch
 
 Overall, this project demonstrates how Python, SQL, and Power BI can be used together to transform raw e-commerce data into meaningful business insights and support data-driven decision-making.
 
-10. Business Recommendations
+## Business Recommendations
 
 Based on the analysis, the following actions are recommended:
 
@@ -246,7 +232,7 @@ Based on the analysis, the following actions are recommended:
 
 These are proposed actions; their effectiveness needs to be measured after implementation.
 
-11. Dataset Limitations
+## Dataset Limitations
 
 The available dataset has certain limitations:
 
@@ -266,7 +252,7 @@ Analytical Considerations:
 - Marketing ROI and ROAS cannot be calculated without campaign expenditure.
 - Observed relationships do not establish causation.
 
-12. Future Work
+## Future Scope
 
 Potential areas for further analysis include:
 
@@ -279,8 +265,7 @@ Potential areas for further analysis include:
 - Actual recovered revenue measurement.
 - Delivery experience analysis by region.
 
-13. How to Run This Project
-
+## How to Run This Project
 Prerequisites
 
 - Python
@@ -312,6 +297,7 @@ Step 4: Run SQL Analysis
 Step 5: Open the Power BI Dashboard
 
 Download or open the ".pbix" file using Power BI Desktop to explore the dashboard.
+
 ## Author and Contact
 Farha Kounen
 Aspiring Data Analyst
